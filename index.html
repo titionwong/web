@@ -1,0 +1,522 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOTUS BRAND | Premium Design Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#111111',
+                        secondary: '#666666',
+                        accent: '#a4966e',
+                        neutral: '#F5F5F5',
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-balance {
+                text-wrap: balance;
+            }
+            .animate-fade-in {
+                animation: fadeIn 0.8s ease-in-out forwards;
+            }
+            .animate-slide-up {
+                animation: slideUp 0.8s ease-out forwards;
+            }
+            .grid-masonry {
+                grid-template-rows: masonry;
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="font-inter bg-white text-primary antialiased" style="width: 100vw; overflow-x: hidden;">
+    <!-- Navigation -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight">LOTUS</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#work" class="text-sm uppercase tracking-widest hover:text-[#a4966e] transition-colors">Work</a>
+                <a href="#about" class="text-sm uppercase tracking-widest hover:text-[#a4966e] transition-colors">About</a>
+                <a href="#services" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">Services</a>
+                <a href="news.html" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">News</a>
+                <a href="#" onclick="showVideoDialog()" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">Lab</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </a>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-t border-gray-100 py-4 animate-fade-in">
+            <div class="container mx-auto px-6 flex flex-col space-y-4">
+                <a href="#work" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">Work</a>
+                <a href="#about" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">About</a>
+                <a href="#services" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">Services</a>
+                <a href="#contact" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">Contact</a>
+            </a>
+        </a>
+    </header>
+    <!-- Hero Section -->
+    <section class="min-h-[70vh] flex items-center justify-center relative overflow-hidden">
+        <div class="container mx-auto px-6 md:px-12 py-24 md:py-0">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-[clamp(2.5rem,8vw,5rem)] font-light leading-tight mb-8 animate-fade-in opacity-0" style="animation-delay: 0.2s">
+                    
+                </h1>
+                
+                <!-- Interactive Tech Image -->
+                <div class="relative w-full h-64 md:h-96 mt-12 overflow-hidden shadow-lg animate-slide-up opacity-0" style="animation-delay: 0.4s">
+                     <img src="https://static.wixstatic.com/media/e1578a_4ecedc847ee04404b87e65dcb74ac6e9~mv2.jpg/v1/fill/w_800,h_528,al_c,q_85,enc_auto/e1578a_4ecedc847ee04404b87e65dcb74ac6e9~mv2.jpg" 
+                          alt="Tech Showcase" 
+                          class="w-full h-full object-cover transition-all duration-500 hover:scale-105"
+                          data-tilt>
+                 </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#work" class="text-primary">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+            
+    </section>
+
+    <!-- Work Section -->
+    <!-- About Section -->
+    <section id="about" class="py-24">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                <div class="order-2 lg:order-1">
+                    <div class="grid grid-cols-2 gap-16 items-start">
+                    <div>
+                        <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-light mb-4 text-left">Welcome</h2>
+                    </div>
+                    <div>
+                        <p class="text-secondary mb-6 leading-relaxed">
+                            
+                        </p>
+                    </div>
+                </div>
+                    <p class="text-secondary mb-8 leading-relaxed">
+
+                </div>
+            </div>
+            
+            
+
+    </section>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Work Section -->
+    <section id="work" class="py-24 bg-neutral">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-light mb-4 text-left">Selected Work</h2>
+
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Work Item 1 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-4" style="aspect-ratio: 3/2;">
+                        <img src="https://static.wixstatic.com/media/e1578a_4e439a9e8f734038a3192087868ee573~mv2_d_1600_1200_s_2.jpg/v1/fill/w_1200,h_900,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/e1578a_4e439a9e8f734038a3192087868ee573~mv2_d_1600_1200_s_2.jpg" alt="Project 1" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <div class="h-16">
+                        <h3 class="text-lg font-medium">Project Title</h3>
+                        <p class="text-sm text-gray-500">Project Description</p>
+                    </div>
+                </div>
+                <!-- Work Item 2 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-4" style="aspect-ratio: 3/2;">
+                        <img src="https://static.wixstatic.com/media/e1578a_91e2e48561bf4f2b87c97e3c97528fa5~mv2.jpg/v1/fill/w_800,h_528,al_c,q_85,enc_auto/e1578a_91e2e48561bf4f2b87c97e3c97528fa5~mv2.jpg" alt="Project 2" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <div class="h-16">
+                        <h3 class="text-lg font-medium">Project Title</h3>
+                        <p class="text-sm text-gray-500">Project Description</p>
+                    </div>
+                </div>
+                <!-- Work Item 3 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-4" style="aspect-ratio: 3/2;">
+                        <img src="https://static.wixstatic.com/media/e1578a_4ecedc847ee04404b87e65dcb74ac6e9~mv2.jpg/v1/fill/w_800,h_528,al_c,q_85,enc_auto/e1578a_4ecedc847ee04404b87e65dcb74ac6e9~mv2.jpg" alt="Project 3" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <div class="h-16">
+                        <h3 class="text-lg font-medium">Project Title</h3>
+                        <p class="text-sm text-gray-500">Project Description</p>
+                    </div>
+                </div>
+                <!-- Work Item 4 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-4" style="aspect-ratio: 3/2;">
+                        <img src="https://static.wixstatic.com/media/e1578a_cf158461fd0e4a6ea855ff8bb77a769c~mv2_d_11811_5906_s_4_2.jpg/v1/fill/w_1510,h_755,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/e1578a_cf158461fd0e4a6ea855ff8bb77a769c~mv2_d_11811_5906_s_4_2.jpg" alt="Project 4" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <div class="h-16">
+                        <h3 class="text-lg font-medium">Project Title</h3>
+                        <p class="text-sm text-gray-500">Project Description</p>
+                    </div>
+                </div>
+                <!-- Work Item 5 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-4" style="aspect-ratio: 3/2;">
+                        <img src="https://static.wixstatic.com/media/e1578a_8c36a7672cbc4bfb898e02ad533e58dc~mv2.jpg/v1/fill/w_800,h_528,al_c,q_85,enc_auto/e1578a_8c36a7672cbc4bfb898e02ad533e58dc~mv2.jpg" alt="Project 5" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <div class="h-16">
+                        <h3 class="text-lg font-medium">Project Title</h3>
+                        <p class="text-sm text-gray-500">Project Description</p>
+                    </div>
+                </div>
+                <!-- Work Item 6 -->
+                <div class="group">
+                    <div class="relative overflow-hidden mb-4" style="aspect-ratio: 3/2;">
+                        <img src="https://via.placeholder.com/800x528" alt="Project 6" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <div class="h-16">
+                        <h3 class="text-lg font-medium">Project Title</h3>
+                        <p class="text-sm text-gray-500">Project Description</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-16">
+                <a href="work.html" class="inline-block px-8 py-3 text-sm uppercase tracking-widest border-b border-dotted border-gray-300 hover:border-yellow-500 hover:text-yellow-500 transition-all duration-300">
+                    View all
+                </a>
+            </div>
+    </section>
+
+<!-- Services Section -->
+    <section id="services" class="py-24 bg-neutral">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                
+                <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-light mb-4 text-left">Services</h2>
+
+            </div>
+        
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <a href="#brand-identity" class="block bg-white p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-accent text-3xl mb-6">
+                        <i class="fa-solid fa-paintbrush"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-4">Brand Identity</h3>
+                    <p class="text-secondary text-sm leading-relaxed">
+                        We create cohesive brand identities that resonate with your audience and stand out in the market. From logos to color palettes and typography systems.
+                    </p>
+                </a>
+                
+                <!-- Service 2 -->
+                
+                
+                <!-- Service 3 -->
+                
+                
+                <!-- Service 4 -->
+                <a href="#cultural-creative" class="block bg-white p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-accent text-3xl mb-6">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-4">Cultural Creative Products</h3>
+                    <p class="text-secondary text-sm leading-relaxed">
+                        Creating packaging solutions that not only protect your product but also communicate your brand story and values effectively.
+                    </p>
+                </a>
+                
+                <!-- Service 5 -->
+                <a href="#digital-marketing" class="block bg-white p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-accent text-3xl mb-6">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-4">Integrated Digital Marketing</h3>
+                    <p class="text-secondary text-sm leading-relaxed">
+                        We deliver integrated marketing solutions that align your brand strategy, boost market visibility
+                    </p>
+                </a>
+                
+                <!-- Service 6 -->
+                <a href="#brand-strategy" class="block bg-white p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-accent text-3xl mb-6">
+                        <i class="fa-solid fa-pencil"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-4">Brand Strategy & Corp Culture</h3>
+                    <p class="text-secondary text-sm leading-relaxed">
+                        We help clients craft and execute brand strategies that clarify positioning, enhance brand equity, and drive brand exposure.
+                    </p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-light mb-4 text-left">Client Testimonials</h2>
+
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-neutral p-8">
+                    <div class="text-accent mb-6">
+                        <i class="fa-solid fa-quote-left text-3xl"></i>
+                    </div>
+                    <p class="text-secondary italic mb-6 leading-relaxed">
+                        "LOTUS transformed our brand identity with their minimalist approach. The result is clean, modern, and perfectly captures what we stand for. Their attention to detail is remarkable."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/id/1001/100/100" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-medium">Sarah Johnson</h4>
+                            <p class="text-secondary text-sm">CEO, DesignMatic</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-neutral p-8">
+                    <div class="text-accent mb-6">
+                        <i class="fa-solid fa-quote-left text-3xl"></i>
+                    </div>
+                    <p class="text-secondary italic mb-6 leading-relaxed">
+                        "Working with LOTUS was a dream. They took our complex ideas and transformed them into a beautiful, easy-to-use website. The process was smooth and the results exceeded our expectations."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/id/1002/100/100" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-medium">Michael Chen</h4>
+                            <p class="text-secondary text-sm">Founder, TechStart</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-neutral p-8">
+                    <div class="text-accent mb-6">
+                        <i class="fa-solid fa-quote-left text-3xl"></i>
+                    </div>
+                    <p class="text-secondary italic mb-6 leading-relaxed">
+                        "The packaging design LOTUS created for our product line has significantly increased our shelf presence. Their ability to balance aesthetics with functionality is impressive."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/id/1003/100/100" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-medium">Emma Rodriguez</h4>
+                            <p class="text-secondary text-sm">Creative Director, Artisan Brands</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white text-primary">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-primary text-white/80 border-t border-white/10">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-6">LOTUS</h3>
+                    <p class="text-sm leading-relaxed">
+                        Creating minimalist design solutions that make a meaningful impact.
+                    </p>
+                </div>
+                
+
+                <div>
+                    <h4 class="text-white font-medium mb-6">Services</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-accent transition-colors">Brand Identity</a></li>
+                        
+                        <li><a href="#" class="hover:text-accent transition-colors">Packaging Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mr-4">
+                    <h4 class="text-white font-medium mb-6">Contact</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="text-accent text-lg mr-4 mt-1">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm leading-relaxed">titionwong@foxmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-accent text-lg mr-4 mt-1">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm leading-relaxed">+86 15940112471</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-medium mb-6">Follow Us</h4>
+                    <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/titianwang/" class="w-10 h-10 rounded-[50%] border border-white/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-[50%] border border-white/20 flex items-center justify-center hover:bg-[#a4966e] hover:border-[#a4966e] transition-all duration-300">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-accent hover:border-[#a4966e] transition-all duration-300">
+                                <i class="fa-brands fa-pinterest"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300">
+                                <i class="fa-brands fa-weixin"></i>
+                            </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm mb-4 md:mb-0">© 2025 LOTUS Design Studio. All rights reserved.</p>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#" class="hover:text-accent transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-accent transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-md', 'py-2');
+                navbar.classList.remove('py-4');
+            } else {
+                navbar.classList.remove('bg-white', 'shadow-md', 'py-2');
+                navbar.classList.add('py-4');
+            }
+        });
+        
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            } else {
+                menuToggle.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+            }
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Scroll animation for elements
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('[data-aos]');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementPosition < windowHeight * 0.85) {
+                    element.classList.add('animate-fade-in');
+                }
+            });
+        };
+        
+        // Initial check on page load
+        window.addEventListener('load', animateOnScroll);
+        // Check on scroll
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+
+
+    <div id="videoDialog" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 hidden">
+    <div class="bg-white p-8 rounded-lg max-w-4xl w-full">
+        <div class="flex justify-between items-center mb-4">
+            <h3 class="text-xl font-bold">Lab Video</h3>
+            <button onclick="hideVideoDialog()" class="text-gray-500 hover:text-gray-700">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="aspect-w-16 aspect-h-9">
+            <iframe width="100%" height="500" src="https://player.bilibili.com/player.html?bvid=YOUR_BVID" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+        </div>
+    </div>
+</div>
+<script>
+function showVideoDialog() {
+    document.getElementById('videoDialog').classList.remove('hidden');
+}
+function hideVideoDialog() {
+    document.getElementById('videoDialog').classList.add('hidden');
+}
+</script>
+</body></html>

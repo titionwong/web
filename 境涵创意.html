@@ -1,0 +1,307 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOTUS BRAND | Premium Design Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#111111',
+                        secondary: '#666666',
+                        accent: '#a4966e',
+                        neutral: '#F5F5F5',
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-balance {
+                text-wrap: balance;
+            }
+            .animate-fade-in {
+                animation: fadeIn 0.8s ease-in-out forwards;
+            }
+            .animate-slide-up {
+                animation: slideUp 0.8s ease-out forwards;
+            }
+            .grid-masonry {
+                grid-template-rows: masonry;
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="font-inter bg-white text-primary antialiased" style="width: 100vw; overflow-x: hidden;">
+    <!-- Navigation -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-tight">LOTUS</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#work" class="text-sm uppercase tracking-widest hover:text-[#a4966e] transition-colors">Work</a>
+                <a href="#about" class="text-sm uppercase tracking-widest hover:text-[#a4966e] transition-colors">About</a>
+                <a href="#services" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">Services</a>
+                <a href="news.html" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">News</a>
+                <a href="#" onclick="showVideoDialog()" class="text-sm uppercase tracking-widest hover:text-accent transition-colors">Lab</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </a>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full border-t border-gray-100 py-4 animate-fade-in">
+            <div class="container mx-auto px-6 flex flex-col space-y-4">
+                <a href="#work" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">Work</a>
+                <a href="#about" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">About</a>
+                <a href="#services" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">Services</a>
+                <a href="#contact" class="text-sm uppercase tracking-widest hover:text-accent transition-colors py-2">Contact</a>
+            </a>
+        </a>
+    </header>
+    
+                
+
+            
+    </section>
+
+    <!-- Work Section -->
+
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Work Section -->
+    <section id="work" class="py-24 bg-neutral">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-light mb-4 text-left">JingHan Interior Design<br>境涵创意</h2>
+            </div>
+            <div class="grid grid-cols-1 gap-y-12">
+                <!-- 图片展示区 -->
+                <div class="relative overflow-hidden mb-12" style="aspect-ratio: 16/9;">
+                    <img src="https://via.placeholder.com/1600x900" alt="JingHan Interior Design" class="w-full h-full object-cover">
+                </div>
+                
+                <!-- 文字阐述区 -->
+                <div class="prose max-w-[50%] text-left">
+                    <p class="text-secondary text-sm mb-6 leading-relaxed">境涵创意是一家注重创新的室内设计公司，在品牌塑造时，了解到创始人十分喜爱丹顶鹤，有着幸福、吉祥、长寿和忠贞的吉祥象征，同时人们也称鹤为“一品鸟”，把鹤作为品德高尚的象征。为此，特意设计了一款手绘鹤作为公司的形象。</p>
+                    
+                    <p class="text-secondary text-sm mb-6 leading-relaxed">在设计logo时，运用了字母连接的正负结构作为JingHan Interior Design的缩写（JHD），在平面中制造出错视觉空间，表达企业的专业与创新精神。</p>
+                    
+                    <p class="text-secondary text-sm mb-6 leading-relaxed">在配色上发展了丹顶鹤的红，选用沉稳的红色，热情又不失专业，在视觉上形成企业色彩的统一。</p>
+                </div>
+                
+            </div>
+
+    </section>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white text-primary">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-primary text-white/80 border-t border-white/10">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-6">LOTUS</h3>
+                    <p class="text-sm leading-relaxed">
+                        Creating minimalist design solutions that make a meaningful impact.
+                    </p>
+                </div>
+                
+
+                <div>
+                    <h4 class="text-white font-medium mb-6">Services</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-accent transition-colors">Brand Identity</a></li>
+                        
+                        <li><a href="#" class="hover:text-accent transition-colors">Packaging Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mr-4">
+                    <h4 class="text-white font-medium mb-6">Contact</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="text-accent text-lg mr-4 mt-1">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm leading-relaxed">titionwong@foxmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-accent text-lg mr-4 mt-1">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm leading-relaxed">+86 15940112471</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-medium mb-6">Follow Us</h4>
+                    <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/titianwang/" class="w-10 h-10 rounded-[50%] border border-white/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-[50%] border border-white/20 flex items-center justify-center hover:bg-[#a4966e] hover:border-[#a4966e] transition-all duration-300">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-accent hover:border-[#a4966e] transition-all duration-300">
+                                <i class="fa-brands fa-pinterest"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-300">
+                                <i class="fa-brands fa-weixin"></i>
+                            </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm mb-4 md:mb-0">© 2025 LOTUS Design Studio. All rights reserved.</p>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#" class="hover:text-accent transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-accent transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-md', 'py-2');
+                navbar.classList.remove('py-4');
+            } else {
+                navbar.classList.remove('bg-white', 'shadow-md', 'py-2');
+                navbar.classList.add('py-4');
+            }
+        });
+        
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            } else {
+                menuToggle.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+            }
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Scroll animation for elements
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('[data-aos]');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementPosition < windowHeight * 0.85) {
+                    element.classList.add('animate-fade-in');
+                }
+            });
+        };
+        
+        // Initial check on page load
+        window.addEventListener('load', animateOnScroll);
+        // Check on scroll
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+
+
+    <div id="videoDialog" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 hidden">
+    <div class="bg-white p-8 rounded-lg max-w-4xl w-full">
+        <div class="flex justify-between items-center mb-4">
+            <h3 class="text-xl font-bold">Lab Video</h3>
+            <button onclick="hideVideoDialog()" class="text-gray-500 hover:text-gray-700">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="aspect-w-16 aspect-h-9">
+            <iframe width="100%" height="500" src="https://player.bilibili.com/player.html?bvid=YOUR_BVID" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+        </div>
+    </div>
+</div>
+<script>
+function showVideoDialog() {
+    document.getElementById('videoDialog').classList.remove('hidden');
+}
+function hideVideoDialog() {
+    document.getElementById('videoDialog').classList.add('hidden');
+}
+</script>
+</body></html>
